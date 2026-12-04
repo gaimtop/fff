@@ -33,3 +33,38 @@
     var s = document.createElement('script'); s.src = ROOT + 'search-index.js'; s.onload = go; document.body.appendChild(s);
   } else go();
 })();
+// Sortable tables: click a heading to sort (numbers high-to-low first), click again to reverse.
+(function () {
+  function val(td) {
+    var t = (td ? td.textContent : '').trim();
+    if (t === '' ) return null;
+    var n = parseFloat(t.replace(/,/g, ''));
+    return isNaN(n) || !/^[-.\d]/.test(t) ? t.toLowerCase() : n;
+  }
+  document.querySelectorAll('table.sortable').forEach(function (table) {
+    var head = table.rows[0];
+    Array.prototype.forEach.call(head.cells, function (th, col) {
+      th.title = 'Click to sort';
+      th.addEventListener('click', function () {
+        var rows = Array.prototype.slice.call(table.rows, 1);
+        var totals = rows.filter(function (r) { return r.classList.contains('total'); });
+        rows = rows.filter(function (r) { return !r.classList.contains('total'); });
+        var numeric = rows.some(function (r) { return typeof val(r.cells[col]) === 'number'; });
+        var dir = th.dataset.dir === 'down' ? 'up' : (th.dataset.dir === 'up' ? 'down' : (numeric ? 'down' : 'up'));
+        Array.prototype.forEach.call(head.cells, function (h) { delete h.dataset.dir; h.classList.remove('sorted-up', 'sorted-down'); });
+        th.dataset.dir = dir; th.classList.add('sorted-' + dir);
+        rows.sort(function (a, b) {
+          var x = val(a.cells[col]), y = val(b.cells[col]);
+          if (x === null && y === null) return 0;
+          if (x === null) return 1;            // blanks always last
+          if (y === null) return -1;
+          if (typeof x !== typeof y) { x = String(x); y = String(y); }
+          var c = x < y ? -1 : x > y ? 1 : 0;
+          return dir === 'up' ? c : -c;
+        });
+        var body = rows[0] ? rows[0].parentNode : table.tBodies[0];
+        rows.concat(totals).forEach(function (r) { body.appendChild(r); });
+      });
+    });
+  });
+})();

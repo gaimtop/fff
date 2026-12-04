@@ -49,3 +49,8 @@ details .sheet_scroll { margin:4px 0 10px; }
 .teams { display:flex; gap:40px; margin:8px 0; }
 .leaders { display:flex; flex-wrap:wrap; gap:10px; }
 .leader { flex:1 1 150px; border:1px dashed #999; padding:6px 8px; font-size:11px; line-height:1.5; }
+table.sortable th { cursor:pointer; user-select:none; }
+table.sortable th:hover { background:#E8E8D8; }
+th.sorted-down::after { content:" \25BC"; font-size:8px; }
+th.sorted-up::after { content:" \25B2"; font-size:8px; }
+.stats table { border-collapse:collapse; font-size:10px; }
