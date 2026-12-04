@@ -38,5 +38,14 @@ mark { background:#FFEE99; }
 .sheet_tab { font-weight:bold; margin:10px 0 3px; }
 .sheet_scroll { overflow-x:auto; max-height:420px; overflow-y:auto; border:1px solid #D9D9D9; }
 .sheet table { border-collapse:collapse; font-size:10px; }
-.sheet th, .sheet td { border:1px solid #E5E5E5; padding:2px 5px; white-space:nowrap; }
+.sheet th, .sheet td, .stats th, .stats td { border:1px solid #E5E5E5; padding:2px 5px; white-space:nowrap; }
 .sheet th { background:#F2F2F2; position:sticky; top:0; }
+.stats table td:first-child { white-space:nowrap; }
+.stats tr.total td { font-weight:bold; background:#F7F7EE; }
+.stats { max-height:none; }
+details { margin:3px 0; } details summary { cursor:pointer; color:#993333; font-weight:bold; }
+details .sheet_scroll { margin:4px 0 10px; }
+.small { font-size:11px; color:#999; }
+.teams { display:flex; gap:40px; margin:8px 0; }
+.leaders { display:flex; flex-wrap:wrap; gap:10px; }
+.leader { flex:1 1 150px; border:1px dashed #999; padding:6px 8px; font-size:11px; line-height:1.5; }
