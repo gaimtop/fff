@@ -1,0 +1,42 @@
+/* Based on Simple PHP Blog's "Classic" theme (Alexander Palmo), default colors */
+body { color:#666633; font-size:12px; margin:0; padding:0; background:#CCCC99;
+  font-family: Arial, Helvetica, sans-serif; }
+#page { width:780px; max-width:100%; margin:0 auto; border:1px solid #4D4D45; background:#999966; }
+#header_image { border-bottom:1px solid #4D4D45; line-height:0; }
+#header_image img { width:100%; height:auto; }
+#header { font-family:'Trebuchet MS','Gill Sans',Helvetica,sans-serif; padding:4px 12px;
+  border-bottom:1px solid #4D4D45; font-size:14px; font-weight:bold; }
+#header a, #header a:visited { color:#FFFFFF; }
+#pagebody { display:flex; background:#FFFFFF; }
+#maincontent { flex:1; min-width:0; padding:20px; background:#FFFFFF; line-height:1.45; }
+#sidebar { width:200px; flex:none; padding:10px; background:#F2F2F2; border-left:1px solid #D9D9D9; font-size:11px; }
+#footer { border-top:1px solid #4D4D45; color:#666666; background:#EEEEEE; padding:10px; }
+h1,h2,h3,h4 { font-family:'Trebuchet MS','Gill Sans',Helvetica,sans-serif; color:#666633;
+  text-shadow:#bbb 2px 2px 1px; margin:2px 0 10px; }
+h2 { font-size:18px; } h3 { font-size:15px; margin-top:10px; }
+a:link, a:visited { font-weight:bold; text-decoration:none; color:#993333; }
+a:hover { text-decoration:underline; color:#FF3333; }
+hr { background:#D9D9D9; height:1px; border:0; margin:8px 0; }
+.blog_subject { font-family:'Trebuchet MS','Gill Sans',Helvetica,sans-serif; font-size:15px; font-weight:bold; }
+.blog_subject a:link, .blog_subject a:visited { color:#666633; }
+.blog_byline { color:#999999; font-size:10px; margin-bottom:10px; }
+.blog_footer { margin-top:10px; font-size:11px; }
+.divider { margin:20px 0 15px; border-bottom:1px solid #D9D9D9; }
+#sidebar .divider { margin:8px 0; border:0; }
+.menu_title { font-family:'Trebuchet MS','Gill Sans',Helvetica,sans-serif; font-weight:bold; margin-bottom:3px; }
+.menu_body { padding:10px; border:1px dashed #999; }
+.deadlink { color:#999; text-decoration:line-through; }
+.comment { margin:12px 0; padding:8px 10px; background:#F7F7EE; border-left:3px solid #CCCC99; }
+.comment .blog_subject { font-size:13px; }
+.gone { padding:8px; margin:6px 0; background:#F2F2F2; border:1px dashed #999; color:#999; font-style:italic; }
+.pager { margin-top:15px; text-align:center; }
+.result { margin:0 0 12px; } .result small { color:#999; }
+mark { background:#FFEE99; }
+@media (max-width:700px) { #pagebody { flex-direction:column; } #sidebar { width:auto; border-left:0; border-top:1px solid #D9D9D9; } }
+.sheet { margin:6px 0; }
+.sheet_note { font-size:10px; color:#999; font-style:italic; margin-bottom:4px; }
+.sheet_tab { font-weight:bold; margin:10px 0 3px; }
+.sheet_scroll { overflow-x:auto; max-height:420px; overflow-y:auto; border:1px solid #D9D9D9; }
+.sheet table { border-collapse:collapse; font-size:10px; }
+.sheet th, .sheet td { border:1px solid #E5E5E5; padding:2px 5px; white-space:nowrap; }
+.sheet th { background:#F2F2F2; position:sticky; top:0; }
