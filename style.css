@@ -54,3 +54,9 @@ table.sortable th:hover { background:#E8E8D8; }
 th.sorted-down::after { content:" \25BC"; font-size:8px; }
 th.sorted-up::after { content:" \25B2"; font-size:8px; }
 .stats table { border-collapse:collapse; font-size:10px; }
+table.status { border-collapse:collapse; margin:8px 0 6px; font-size:11px; }
+table.status th, table.status td { border:1px solid #D9D9D9; padding:3px 12px; text-align:left; }
+table.status th { background:#F2F2F2; }
+.st-complete { color:#3a7a2a; font-weight:bold; }
+.st-partial { color:#a06a00; font-weight:bold; }
+.st-team { color:#993333; font-weight:bold; }
