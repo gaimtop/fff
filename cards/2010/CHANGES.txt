@@ -1,0 +1,17 @@
+3/23/2010
+- pitcher cards are now adjusted to account for the quality of the
+defense behind them, rather than assuming an "average" defense
+
+CHARTS
+Fixes:
+- corrected numeric typo in the DF chart (Av power)
+- corrected numeric typos in the E chart (c & 1b)
+- corrected a few numeric typos in the Weather charts
+
+Mods:
+- modified the PICKOFF/ATTEMPTS result on the JUMP CHART, instead of
+automatic pickoff the runner attempts steal with -8 adjustment to ASR
+
+New:
+- Turf fields now have field ratings (Poor & Fair), E! chart updated.
+

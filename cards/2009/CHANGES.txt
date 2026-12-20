@@ -1,0 +1,17 @@
+4/19/2009
+- added separate batter pull/spray/opp rating for DF
+- new WP/PB chart & more accurate pitcher/catcher ratings
+
+CHARTS
+Fixes:
+- OFR rsp was missing 76
+- clarified that sore hamstring on sb injury play is concurrent with injury
+
+Mods:
+- better resolution of BLK+ in new WP/PB chart
+- allow defense choice of out on RG+ to 3b with runners on 1st/2nd
+- if precipitation is Snow and weather is not cool/cold, resolve like Showers
+
+New:
+- new WP/PB chart & more accurate pitcher/catcher ratings
+
