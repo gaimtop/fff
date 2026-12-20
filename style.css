@@ -60,3 +60,10 @@ table.status th { background:#F2F2F2; }
 .st-complete { color:#3a7a2a; font-weight:bold; }
 .st-partial { color:#a06a00; font-weight:bold; }
 .st-team { color:#993333; font-weight:bold; }
+
+/* standings: the two divisions spread across the width, with an empty column between them */
+.sheet table.standings { width:100%; }
+.sheet table.standings .gap { width:100%; background:none; border-top:none; border-bottom:none; }
+/* expected records: headings wrap so every column fits */
+.sheet table.wrap-head { width:100%; }
+.sheet table.wrap-head th { white-space:normal; vertical-align:bottom; }
