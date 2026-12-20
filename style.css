@@ -67,3 +67,5 @@ table.status th { background:#F2F2F2; }
 /* expected records: headings wrap so every column fits */
 .sheet table.wrap-head { width:100%; }
 .sheet table.wrap-head th { white-space:normal; vertical-align:bottom; }
+/* a gap between the standings and the expected records below them */
+.sheet .sheet_scroll + .sheet_scroll { margin-top:14px; }
